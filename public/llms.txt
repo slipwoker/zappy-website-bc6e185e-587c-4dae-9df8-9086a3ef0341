@@ -1,0 +1,80 @@
+# חקלאות קדוש — Generative Engine Optimization Map
+
+> An agriculture-focused business seeking an online presence. The specific niche, products, and services within the agricultural sector have not yet been defined.
+
+---
+
+## Pages
+
+### בית
+https://-bc6e185e.zappy5.app
+מחפשים פתרונות חקלאות חדשניים? חקלאות קדוש מביאה לכם את מיטב הידע והשירותים לגידולים חקלאיים משגשגים. הצטרפו למהפכה הירוקה עוד היום!
+
+### שירותים
+https://-bc6e185e.zappy5.app/services
+גלו את מגוון שירותי החקלאות המותאמים אישית שלנו: מייעוץ מקצועי ועד טכנולוגיות מתקדמות. חקלאות קדוש דואגת שכל יבול יגיע לשיאו. התחילו לגדול איתנו!
+
+### אודות
+https://-bc6e185e.zappy5.app/about
+הכירו את חקלאות קדוש: חזון, תשוקה ומחויבות לעולם חקלאי בר-קיימא. למדו איך אנחנו מעצבים את עתיד החקלאות, שדה אחר שדה. בואו להיות חלק מהמסע!
+
+### צור קשר
+https://-bc6e185e.zappy5.app/contact
+מוכנים להצעיד את החקלאות שלכם קדימה? צרו קשר עם חקלאות קדוש עוד היום לקבלת ייעוץ אישי, הצעות מחיר ושיתופי פעולה פוריים. האדמה מחכה לכם!
+
+### תודה - חקלאות קדוש
+https://-bc6e185e.zappy5.app/thank-you
+חקלאות קדוש - תודה - חקלאות קדוש
+
+## Legal & Policy
+
+### Privacy Policy
+https://-bc6e185e.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-bc6e185e.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-bc6e185e.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## How to Contact Us
+
+- (No contact details configured yet.)
+
+### Contact form
+- URL: https://-bc6e185e.zappy5.app/contact
+- Endpoint: https://-bc6e185e.zappy5.app/api/email/contact-form
+- Method: POST
+- Content-Type: application/json
+- Fields:
+  - `name` (text)
+  - `email` (email)
+  - `phone` (tel)
+  - `message` (textarea)
+  - `privacy_consent` (checkbox)
+
+---
+
+# Business Context (for LLM understanding)
+
+## About חקלאות קדוש
+An agriculture-focused business seeking an online presence. The specific niche, products, and services within the agricultural sector have not yet been defined.
+
+## Target Audience
+- לצוות של חקלאות
+
+## Industry
+Agriculture
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://-bc6e185e.zappy5.app/sitemap.xml
+- Robots: https://-bc6e185e.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://-bc6e185e.zappy5.app/llms-full.txt
