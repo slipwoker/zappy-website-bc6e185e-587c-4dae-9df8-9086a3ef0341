@@ -2,13 +2,13 @@
 
 An agriculture-focused business seeking an online presence. The specific niche, products, and services within the agricultural sector have not yet been defined.
 
-Source: https://-bc6e185e.zappy5.app
+Source: https://example.com
 
 ---
 
 ## צומחים יחד עם חקלאות מתקדמת — חקלאות קדוש
 
-URL: https://-bc6e185e.zappy5.app
+URL: https://example.com
 Description: מחפשים פתרונות חקלאות חדשניים? חקלאות קדוש מביאה לכם את מיטב הידע והשירותים לגידולים חקלאיים משגשגים. הצטרפו למהפכה הירוקה עוד היום!
 
 צומחים יחד עם חקלאות מתקדמת — חקלאות קדוש
@@ -354,7 +354,7 @@ Description: מחפשים פתרונות חקלאות חדשניים? חקלאו
 
 ## הכוח שמניע את השדה שלכם — חקלאות קדוש
 
-URL: https://-bc6e185e.zappy5.app/services
+URL: https://example.com/services
 Description: גלו את מגוון שירותי החקלאות המותאמים אישית שלנו: מייעוץ מקצועי ועד טכנולוגיות מתקדמות. חקלאות קדוש דואגת שכל יבול יגיע לשיאו. התחילו לגדול איתנו!
 
 הכוח שמניע את השדה שלכם — חקלאות קדוש
@@ -700,7 +700,7 @@ Description: גלו את מגוון שירותי החקלאות המותאמים
 
 ## הסיפור מאחורי האדמה הפורייה — חקלאות קדוש
 
-URL: https://-bc6e185e.zappy5.app/about
+URL: https://example.com/about
 Description: הכירו את חקלאות קדוש: חזון, תשוקה ומחויבות לעולם חקלאי בר-קיימא. למדו איך אנחנו מעצבים את עתיד החקלאות, שדה אחר שדה. בואו להיות חלק מהמסע!
 
 הסיפור מאחורי האדמה הפורייה — חקלאות קדוש
@@ -1061,7 +1061,7 @@ Description: הכירו את חקלאות קדוש: חזון, תשוקה ומח�
 
 ## בואו נזרע הצלחה ביחד — חקלאות קדוש
 
-URL: https://-bc6e185e.zappy5.app/contact
+URL: https://example.com/contact
 Description: מוכנים להצעיד את החקלאות שלכם קדימה? צרו קשר עם חקלאות קדוש עוד היום לקבלת ייעוץ אישי, הצעות מחיר ושיתופי פעולה פוריים. האדמה מחכה לכם!
 
 בואו נזרע הצלחה ביחד — חקלאות קדוש
@@ -1411,7 +1411,7 @@ Description: מוכנים להצעיד את החקלאות שלכם קדימה? 
 
 ## מדיניות פרטיות
 
-URL: https://-bc6e185e.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -1652,7 +1652,7 @@ Description: מדיניות הפרטיות שלנו - כיצד אנו אוספי
 
 ## הצהרת נגישות
 
-URL: https://-bc6e185e.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -1902,7 +1902,7 @@ Description: הצהרת הנגישות שלנו - מחויבותנו לנגיש�
 
 ## תנאי שימוש
 
-URL: https://-bc6e185e.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -2171,7 +2171,7 @@ Description: תנאי השימוש באתר - הזכויות והחובות של
 
 ## תודה - חקלאות קדוש
 
-URL: https://-bc6e185e.zappy5.app/thank-you
+URL: https://example.com/thank-you
 Description: חקלאות קדוש - תודה - חקלאות קדוש
 
 תודה - חקלאות קדוש
